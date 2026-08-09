@@ -1,6 +1,7 @@
 import Navbar from './components/Navbar.jsx'
 import Hero from './sections/Hero.jsx'
 import Stats from './sections/Stats.jsx'
+import About from './sections/About.jsx'
 
 function App() {
   return (
@@ -9,6 +10,7 @@ function App() {
       <main>
         <Hero />
         <Stats />
+        <About />
       </main>
     </>
   )
