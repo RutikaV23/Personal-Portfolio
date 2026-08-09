@@ -3,6 +3,7 @@ import Hero from './sections/Hero.jsx'
 import Stats from './sections/Stats.jsx'
 import About from './sections/About.jsx'
 import TechStack from './sections/TechStack.jsx'
+import Projects from './sections/Projects.jsx'
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
         <Stats />
         <About />
         <TechStack />
+        <Projects />
       </main>
     </>
   )
