@@ -1,3 +1,5 @@
+import stockInventoryImage from '../assets/stock-inventory-dashboard.png'
+
 const projects = [
   {
     id: 'biomedical-waste',
@@ -21,7 +23,8 @@ const projects = [
     highlight: '50+ Products',
     link: 'https://example.com',
     github: 'https://github.com/',
-    image: null,
+    image: stockInventoryImage,
+    alt: 'Stock Inventory Management System dashboard',
   },
   {
     id: 'shopping-app',

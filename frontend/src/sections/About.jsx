@@ -261,7 +261,7 @@ function About() {
       <div className="about__grid">
         <div className="about__left">
           <span className="about__label">About Me</span>
-          <h2 className="about__heading">Get to know me! 👋</h2>
+          <h2 className="about__heading">Get to know me!</h2>
           <p className="about__intro">
             I&apos;m a Computer Science graduate and Software Developer with hands-on
             experience building backend systems and full-stack applications. I enjoy
@@ -330,7 +330,6 @@ function About() {
         </div>
 
         <div className="about__right">
-          <span className="about__label">What I Do</span>
           <h3 className="about__panel-heading">What I Do</h3>
           <div className="services-grid">
             {SERVICES.map((service) => {

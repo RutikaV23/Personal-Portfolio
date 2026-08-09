@@ -120,8 +120,6 @@ function Hero() {
 
       <div className="hero__grid">
         <div className="hero__content">
-          <span className="hero__badge">Hello, I'm 👋</span>
-
           <h1 className="hero__title">
             <span className="hero__name-gradient">Rutika</span>{' '}
             <span className="hero__name-white">Vaidya</span>

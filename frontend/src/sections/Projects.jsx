@@ -51,7 +51,7 @@ function ProjectPreview({ project }) {
   if (project.image) {
     return (
       <div className="project-card__preview">
-        <img src={project.image} alt={`Screenshot of ${project.title}`} />
+        <img src={project.image} alt={project.alt ?? `Screenshot of ${project.title}`} />
         {project.highlight && (
           <span className="project-card__highlight">{project.highlight}</span>
         )}
