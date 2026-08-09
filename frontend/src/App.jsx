@@ -1,10 +1,13 @@
 import Navbar from './components/Navbar.jsx'
+import Hero from './sections/Hero.jsx'
 
 function App() {
   return (
     <>
       <Navbar />
-      <main id="home"></main>
+      <main>
+        <Hero />
+      </main>
     </>
   )
 }
