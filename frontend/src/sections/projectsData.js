@@ -9,7 +9,7 @@ const projects = [
     title: 'Biomedical Waste Management System',
     category: 'Backend / Full-Stack',
     description:
-      'Production-oriented biomedical waste management platform for managing organizations, facilities, waste workflows, authentication, permissions and audit activity.',
+      'A comprehensive system for managing biomedical waste operations across organizations and facilities. Supports organization onboarding, hospital-agency coordination, and end-to-end waste workflows. Includes secure user access, activity tracking, and audit management for better compliance and traceability.',
     technologies: ['Node.js', 'Express.js', 'MySQL', 'JWT', 'React.js'],
     highlight: '20+ REST APIs',
     link: 'https://example.com',
@@ -22,7 +22,7 @@ const projects = [
     title: 'Stock Inventory Management System',
     category: 'Full-Stack',
     description:
-      'Full-stack inventory management application for managing products, stock-in and stock-out transactions, search, pagination, dashboard analytics and Excel reports.',
+      'A complete inventory management system for managing products and stock transactions efficiently. Supports stock-in and stock-out operations with search, pagination, and dashboard analytics. Also provides Excel report generation to simplify inventory tracking and reporting.',
     technologies: ['Java', 'Spring Boot', 'React.js', 'MySQL'],
     highlight: '50+ Products',
     link: 'https://example.com',
@@ -35,7 +35,7 @@ const projects = [
     title: 'Shopping Application',
     category: 'Java Full-Stack',
     description:
-      'E-commerce web application built using MVC architecture with authentication, role-based access, shopping cart, checkout and order management.',
+      'An e-commerce application designed to provide a complete online shopping experience. Supports customer and administrator roles with secure access and product management. Includes shopping cart, checkout, and order management features for handling the complete purchase workflow.',
     technologies: ['Java', 'Spring MVC', 'Servlets', 'MySQL'],
     link: 'https://example.com',
     github: 'https://github.com/',
@@ -47,7 +47,7 @@ const projects = [
     title: 'Citrus Disease Identification',
     category: 'Machine Learning / Application',
     description:
-      'Application for identifying citrus plant diseases from images and helping users recognize potential disease conditions.',
+      'An application designed to identify diseases affecting citrus plants from uploaded leaf images. Analyzes the submitted image and provides the predicted disease along with relevant information. Helps users understand the detected condition and provides useful recommendations.',
     technologies: null,
     techComingSoon: true,
     link: 'https://example.com',

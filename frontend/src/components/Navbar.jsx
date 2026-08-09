@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import resume from '../assets/resume/Rutika-Vaidya-Resume.pdf'
 import './Navbar.css'
 
 const NAV_LINKS = [
@@ -11,7 +12,7 @@ const NAV_LINKS = [
   { id: 'contact', label: 'Contact' },
 ]
 
-const RESUME_PATH = '/resume/Rutika-Vaidya-Resume.pdf'
+const RESUME_PATH = resume
 
 function DownloadIcon() {
   return (
@@ -133,7 +134,7 @@ function Navbar() {
         <a
           href={RESUME_PATH}
           className="navbar__resume"
-          download
+          download="Rutika-Vaidya-Resume.pdf"
           aria-label="Download resume"
         >
           <DownloadIcon />
@@ -172,7 +173,7 @@ function Navbar() {
         <a
           href={RESUME_PATH}
           className="navbar__resume"
-          download
+          download="Rutika-Vaidya-Resume.pdf"
           onClick={closeMenu}
           aria-label="Download resume"
         >

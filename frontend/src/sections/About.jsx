@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
+import resume from '../assets/resume/Rutika-Vaidya-Resume.pdf'
 import './About.css'
 
-const RESUME_PATH = '/resume/Rutika-Vaidya-Resume.pdf'
+const RESUME_PATH = resume
 
 const EDUCATION = [
   {
@@ -322,7 +323,11 @@ function About() {
                 Get a detailed overview of my skills, experience and projects.
               </p>
             </div>
-            <a href={RESUME_PATH} className="resume-card__button" download>
+            <a
+              href={RESUME_PATH}
+              className="resume-card__button"
+              download="Rutika-Vaidya-Resume.pdf"
+            >
               <DownloadIcon />
               <span>Download Resume</span>
             </a>
