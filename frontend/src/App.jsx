@@ -1,8 +1,11 @@
+import Navbar from './components/Navbar.jsx'
+
 function App() {
   return (
-    <main>
-      <h1>Personal Portfolio</h1>
-    </main>
+    <>
+      <Navbar />
+      <main id="home"></main>
+    </>
   )
 }
 
