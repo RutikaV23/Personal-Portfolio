@@ -45,7 +45,7 @@ function Footer() {
             <GithubIcon />
           </a>
           <a
-            href="https://linkedin.com/"
+            href="https://www.linkedin.com/in/rutikavaidya/"
             className="footer__social"
             aria-label="LinkedIn"
             target="_blank"

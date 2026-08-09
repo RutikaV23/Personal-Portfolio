@@ -168,9 +168,9 @@ function Hero() {
               </a>
               <a
                 className="hero__social-link"
-                href="https://linkedin.com/"
+                href="https://www.linkedin.com/in/rutikavaidya/"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 aria-label="LinkedIn"
               >
                 <LinkedInIcon />

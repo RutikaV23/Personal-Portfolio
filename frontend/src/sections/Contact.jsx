@@ -140,7 +140,7 @@ function Contact() {
               </a>
 
               <a
-                href="https://linkedin.com/"
+                  href="https://www.linkedin.com/in/rutikavaidya/"
                 className="contact-info__card"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -184,7 +184,7 @@ function Contact() {
                 </a>
                 <a
                   className="contact-info__social-link"
-                  href="https://linkedin.com/"
+                href="https://www.linkedin.com/in/rutikavaidya/"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn"
