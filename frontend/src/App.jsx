@@ -7,6 +7,7 @@ import Projects from './sections/Projects.jsx'
 import Experience from './sections/Experience.jsx'
 import Certifications from './sections/Certifications.jsx'
 import Contact from './sections/Contact.jsx'
+import Footer from './components/Footer.jsx'
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
         <Certifications />
         <Contact />
       </main>
+      <Footer />
     </>
   )
 }
