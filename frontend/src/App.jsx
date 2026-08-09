@@ -6,6 +6,7 @@ import TechStack from './sections/TechStack.jsx'
 import Projects from './sections/Projects.jsx'
 import Experience from './sections/Experience.jsx'
 import Certifications from './sections/Certifications.jsx'
+import Contact from './sections/Contact.jsx'
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
         <Projects />
         <Experience />
         <Certifications />
+        <Contact />
       </main>
     </>
   )
