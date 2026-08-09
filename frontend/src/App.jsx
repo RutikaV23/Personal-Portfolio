@@ -4,6 +4,7 @@ import Stats from './sections/Stats.jsx'
 import About from './sections/About.jsx'
 import TechStack from './sections/TechStack.jsx'
 import Projects from './sections/Projects.jsx'
+import Experience from './sections/Experience.jsx'
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <About />
         <TechStack />
         <Projects />
+        <Experience />
       </main>
     </>
   )
