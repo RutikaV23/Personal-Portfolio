@@ -1,4 +1,7 @@
+import biomedicalWasteImage from '../assets/biomedical-waste-management.png'
 import stockInventoryImage from '../assets/stock-inventory-dashboard.png'
+import citrusDiseaseImage from '../assets/citrus-disease-identification.png'
+import shoppingImage from '../assets/shopping-application.png'
 
 const projects = [
   {
@@ -11,7 +14,8 @@ const projects = [
     highlight: '20+ REST APIs',
     link: 'https://example.com',
     github: 'https://github.com/',
-    image: null,
+    image: biomedicalWasteImage,
+    alt: 'Biomedical Waste Management System dashboard',
   },
   {
     id: 'stock-inventory',
@@ -35,7 +39,8 @@ const projects = [
     technologies: ['Java', 'Spring MVC', 'Servlets', 'MySQL'],
     link: 'https://example.com',
     github: 'https://github.com/',
-    image: null,
+    image: shoppingImage,
+    alt: 'Shopping Application dashboard',
   },
   {
     id: 'citrus-disease',
@@ -47,7 +52,8 @@ const projects = [
     techComingSoon: true,
     link: 'https://example.com',
     github: 'https://github.com/',
-    image: null,
+    image: citrusDiseaseImage,
+    alt: 'Citrus Disease Identification dashboard',
   },
 ]
 
