@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { sendContactMessage } from '../services/api'
 import './Contact.css'
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
@@ -58,6 +59,8 @@ function Contact() {
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' })
   const [errors, setErrors] = useState({})
   const [submitted, setSubmitted] = useState(false)
+  const [submitting, setSubmitting] = useState(false)
+  const [submitError, setSubmitError] = useState(null)
 
   useEffect(() => {
     const node = sectionRef.current
@@ -87,10 +90,13 @@ function Contact() {
     setForm((prev) => ({ ...prev, [name]: value }))
     setErrors((prev) => (prev[name] ? { ...prev, [name]: undefined } : prev))
     if (submitted) setSubmitted(false)
+    if (submitError) setSubmitError(null)
   }
 
-  const handleSubmit = (event) => {
+  const handleSubmit = async (event) => {
     event.preventDefault()
+
+    if (submitting) return
 
     const nextErrors = {}
     if (!form.name.trim()) nextErrors.name = 'Please enter your name.'
@@ -100,7 +106,27 @@ function Contact() {
     if (!form.message.trim()) nextErrors.message = 'Please enter your message.'
 
     setErrors(nextErrors)
-    setSubmitted(Object.keys(nextErrors).length === 0)
+    setSubmitted(false)
+    setSubmitError(null)
+
+    if (Object.keys(nextErrors).length > 0) return
+
+    setSubmitting(true)
+
+    try {
+      await sendContactMessage({
+        name: form.name.trim(),
+        email: form.email.trim(),
+        subject: form.subject.trim(),
+        message: form.message.trim(),
+      })
+      setSubmitted(true)
+      setForm({ name: '', email: '', subject: '', message: '' })
+    } catch (err) {
+      setSubmitError(err.message || 'Something went wrong. Please try again.')
+    } finally {
+      setSubmitting(false)
+    }
   }
 
   return (
@@ -249,13 +275,18 @@ function Contact() {
 
               {submitted && (
                 <div className="contact-form__success" role="status">
-                  Thanks! Form validation successful. Backend submission will be connected
-                  next.
+                  Thanks! Your message has been sent successfully.
                 </div>
               )}
 
-              <button type="submit" className="contact-form__submit">
-                Send Message
+              {submitError && (
+                <p className="contact-form__error" role="alert">
+                  {submitError}
+                </p>
+              )}
+
+              <button type="submit" className="contact-form__submit" disabled={submitting}>
+                {submitting ? 'Sending...' : 'Send Message'}
                 <SendIcon />
               </button>
             </form>
