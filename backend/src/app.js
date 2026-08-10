@@ -1,5 +1,6 @@
 const express = require('express')
 const cors = require('cors')
+const contactRoutes = require('./routes/contact.routes')
 
 const app = express()
 
@@ -12,5 +13,7 @@ app.get('/api/health', (req, res) => {
     message: 'Portfolio API is running',
   })
 })
+
+app.use('/api/contact', contactRoutes)
 
 module.exports = app
